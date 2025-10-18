@@ -1,0 +1,16 @@
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\bin\Debug\net5.0\IPG203H.exe
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\bin\Debug\net5.0\IPG203H.deps.json
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\bin\Debug\net5.0\IPG203H.runtimeconfig.json
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\bin\Debug\net5.0\IPG203H.runtimeconfig.dev.json
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\bin\Debug\net5.0\IPG203H.dll
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\bin\Debug\net5.0\ref\IPG203H.dll
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\bin\Debug\net5.0\IPG203H.pdb
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\obj\Debug\net5.0\IPG203H.csprojAssemblyReference.cache
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\obj\Debug\net5.0\IPG203H.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\obj\Debug\net5.0\IPG203H.AssemblyInfoInputs.cache
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\obj\Debug\net5.0\IPG203H.AssemblyInfo.cs
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\obj\Debug\net5.0\IPG203H.csproj.CoreCompileInputs.cache
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\obj\Debug\net5.0\IPG203H.dll
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\obj\Debug\net5.0\ref\IPG203H.dll
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\obj\Debug\net5.0\IPG203H.pdb
+C:\Users\Toshiba\source\repos\IPG203H\IPG203H\obj\Debug\net5.0\IPG203H.genruntimeconfig.cache
